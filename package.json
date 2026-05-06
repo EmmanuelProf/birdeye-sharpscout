@@ -1,0 +1,27 @@
+{
+  "name": "birdeye-sharp-scout",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A Birdeye-powered onchain new-token radar for Sprint 3 of the Birdeye Data BIP competition.",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint .",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "lucide-react": "^0.468.0",
+    "next": "^16.1.6",
+    "react": "^19.2.4",
+    "react-dom": "^19.2.4"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "@types/react": "^19.0.2",
+    "@types/react-dom": "^19.0.2",
+    "eslint": "^9.17.0",
+    "eslint-config-next": "^16.1.6",
+    "typescript": "^5.7.2"
+  }
+}
